@@ -1,0 +1,37 @@
+# CopperPilot internal state and cache
+.copperpilot/
+
+# KiCad temporary and backup files
+*-backups/
+*.kicad_prl
+*.lck
+*.tmp
+fp-info-cache
+*.bck
+*.bak
+~*
+*.autosave
+*.kicad_pcb-bak
+*.kicad_sch-bak
+_autosave-*
+*-cache.lib
+sym-lib-table.bak
+fp-lib-table.bak
+*.net
+*.dsn
+*.ses
+*.rpt
+*.erc
+*.drc
+*.gbr
+*.drl
+*.pos
+*.step
+*.stp
+fab/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
