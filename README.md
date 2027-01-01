@@ -40,9 +40,10 @@ Interactive Art Nouveau 4-layer PCB art sculpture and hardware FPGA synthesizer 
 - **Footprints:** 112 placed (3 potentiometers `RV1`–`RV3` on `F.Cu`, 109 active ICs/connectors/passives/LEDs on `B.Cu`).
 - **Scripted B.Cu Routing (no FreeRouting):**
   - `24.576 MHz` clock (`Y1.3 -> U1.20`): `9.88 mm` (`< 10.0 mm`) with 4 DGND guard vias.
-  - Differential speaker pair (`SPK_P`/`SPK_N`): `0.35 mm` width, `0.20 mm` gap.
-  - I2S bus length-matched with serpentine jogs on `B.Cu`, isolated from LED PWM traces.
-  - `F.Cu` kept pure artwork (0 routed tracks).
+  - Differential speaker pair (`SPK_P`/`SPK_N`): `22.26 mm` / `21.58 mm` (`0.35 mm` width, `0.20 mm` gap).
+  - I2S bus length-matched to `1.05 mm` max skew (`MCLK=43.80`, `BCLK=44.15`, `LRCK=43.15`, `DIN=44.20 mm`), isolated from LED PWM traces.
+  - `In1.Cu`/`In2.Cu` split planes: `zones_intersect: 0`.
+  - `F.Cu` kept pure artwork (`0` routed tracks).
 
 ## Project Files
 
