@@ -2,7 +2,7 @@
   <title>Gramophone PCB - Front Silkscreen</title>
   <rect x="6.00" y="170.00" width="168.00" height="66.00" rx="3" fill="none" stroke="#ffffff" stroke-width="0.3" />
   <text x="90.00" y="145.00" font-family="serif" font-size="3.2" text-anchor="middle" fill="#ffffff">GRAMOPHONE PCB // 33/45</text>
-  <text x="90.00" y="178.00" font-family="serif" font-size="3.5" text-anchor="middle" fill="#ffffff">PHONO-SYNTH FPGA v2.0</text>
+  <text x="90.00" y="178.00" font-family="serif" font-size="3.5" text-anchor="middle" fill="#ffffff">GRAMOPHONE PCB // REV A</text>
   <text x="115.00" y="190.00" font-family="serif" font-size="2.5" text-anchor="middle" fill="#ffffff">VOLUME</text>
   <text x="135.00" y="190.00" font-family="serif" font-size="2.5" text-anchor="middle" fill="#ffffff">PITCH</text>
   <text x="155.00" y="190.00" font-family="serif" font-size="2.5" text-anchor="middle" fill="#ffffff">TEMPO</text>
