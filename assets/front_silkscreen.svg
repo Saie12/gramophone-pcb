@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="240mm" viewBox="0 0 180 240">
   <title>Gramophone PCB - Front Silkscreen</title>
-  <rect x="6.00" y="170.00" width="168.00" height="66.00" rx="2.2" fill="none" stroke="#ffffff" stroke-width="0.25" />
+  <rect x="6.00" y="169.80" width="168.00" height="65.80" rx="1.4" fill="none" stroke="#ffffff" stroke-width="0.25" />
   <line x1="7.00" y1="178.20" x2="173.00" y2="178.20" stroke="#ffffff" stroke-width="0.28" />
   <line x1="7.00" y1="179.40" x2="173.00" y2="179.40" stroke="#ffffff" stroke-width="0.16" />
   <text x="90.00" y="138.00" font-family="serif" font-size="2.6" text-anchor="middle" fill="#ffffff">GRAMOPHONE PCB // 33/45</text>
