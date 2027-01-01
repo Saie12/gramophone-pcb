@@ -1,1 +1,1053 @@
-(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "ea0b1253-ba1a-40ab-a411-e24edb93e449") (paper "A3") (title_block (title "Block 7 - Horn Backlight LED Matrix")) (lib_symbols) (embedded_fonts no))
+(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "ea0b1253-ba1a-40ab-a411-e24edb93e449") (paper "A3") (title_block (title "Block 7 - Horn Backlight LED Matrix")) (lib_symbols 
+
+(symbol "lcsc:IS31FL3731-QFLS2-TR" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes) 
+
+(property "Reference" "U" (at 1.27 24.13 0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Value" "IS31FL3731-QFLS2-TR" (at 3.81 -21.59 0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "lcsc:QFN-28_L4.0-W4.0-P0.40-BL-EP" (at 0 -27.94 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304231848_ISSI-Integrated-Silicon-Solution-IS31FL3731-QFLS2-TR_C191206.pdf" (at 0 -30.48 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "-40C~+85C 2.7V~5.5V Built-in PWM QFN-28-EP(4x4) LED Drivers ROHS" (at 0 -33.02 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "LCSC" "C191206" (at 0 -35.56 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "MPN" "IS31FL3731-QFLS2-TR" (at 0 -38.1 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Manufacturer" "ISSI(Integrated Silicon Solution)" (at 0 -40.64 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(symbol "IS31FL3731-QFLS2-TR_1_1" 
+
+(rectangle (start -10.16 22.86) (end 10.16 -20.32) (stroke (width 0.254) (type default)) (fill (type background))) (pin passive line (at -12.7 17.78 0) (length 2.54) (name "CA9" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at -12.7 15.24 0) (length 2.54) (name "SDB" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin passive line (at -12.7 12.7 0) (length 2.54) (name "INTB" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27))))) (pin passive line (at -12.7 10.16 0) (length 2.54) (name "R-EXT" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27))))) (pin passive line (at -12.7 7.62 0) (length 2.54) (name "CB1" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27))))) (pin passive line (at -12.7 5.08 0) (length 2.54) (name "CB2" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27))))) (pin passive line (at -12.7 2.54 0) (length 2.54) (name "CB3" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27))))) (pin passive line (at -12.7 0 0) (length 2.54) (name "CB4" (effects (font (size 1.27 1.27)))) (number "10" (effects (font (size 1.27 1.27))))) (pin passive line (at -12.7 -2.54 0) (length 2.54) (name "CB5" (effects (font (size 1.27 1.27)))) (number "11" (effects (font (size 1.27 1.27))))) (pin passive line (at -12.7 -5.08 0) (length 2.54) (name "CB6" (effects (font (size 1.27 1.27)))) (number "12" (effects (font (size 1.27 1.27))))) (pin passive line (at -12.7 -7.62 0) (length 2.54) (name "CB7" (effects (font (size 1.27 1.27)))) (number "13" (effects (font (size 1.27 1.27))))) (pin passive line (at -12.7 -10.16 0) (length 2.54) (name "CB8" (effects (font (size 1.27 1.27)))) (number "14" (effects (font (size 1.27 1.27))))) (pin passive line (at 12.7 17.78 180) (length 2.54) (name "CA8" (effects (font (size 1.27 1.27)))) (number "28" (effects (font (size 1.27 1.27))))) (pin passive line (at 12.7 15.24 180) (length 2.54) (name "CA7" (effects (font (size 1.27 1.27)))) (number "27" (effects (font (size 1.27 1.27))))) (pin passive line (at 12.7 12.7 180) (length 2.54) (name "CA6" (effects (font (size 1.27 1.27)))) (number "26" (effects (font (size 1.27 1.27))))) (pin passive line (at 12.7 10.16 180) (length 2.54) (name "CA5" (effects (font (size 1.27 1.27)))) (number "25" (effects (font (size 1.27 1.27))))) (pin passive line (at 12.7 7.62 180) (length 2.54) (name "CA4" (effects (font (size 1.27 1.27)))) (number "24" (effects (font (size 1.27 1.27))))) (pin passive line (at 12.7 5.08 180) (length 2.54) (name "CA3" (effects (font (size 1.27 1.27)))) (number "23" (effects (font (size 1.27 1.27))))) (pin passive line (at 12.7 2.54 180) (length 2.54) (name "CA2" (effects (font (size 1.27 1.27)))) (number "22" (effects (font (size 1.27 1.27))))) (pin passive line (at 12.7 0 180) (length 2.54) (name "CA1" (effects (font (size 1.27 1.27)))) (number "21" (effects (font (size 1.27 1.27))))) (pin passive line (at 12.7 -2.54 180) (length 2.54) (name "SCL" (effects (font (size 1.27 1.27)))) (number "20" (effects (font (size 1.27 1.27))))) (pin passive line (at 12.7 -5.08 180) (length 2.54) (name "SDA" (effects (font (size 1.27 1.27)))) (number "19" (effects (font (size 1.27 1.27))))) (pin passive line (at 12.7 -7.62 180) (length 2.54) (name "AD" (effects (font (size 1.27 1.27)))) (number "18" (effects (font (size 1.27 1.27))))) (pin passive line (at 12.7 -10.16 180) (length 2.54) (name "IN" (effects (font (size 1.27 1.27)))) (number "17" (effects (font (size 1.27 1.27))))) (pin passive line (at 12.7 -12.7 180) (length 2.54) (name "C_FILT" (effects (font (size 1.27 1.27)))) (number "16" (effects (font (size 1.27 1.27))))) (pin passive line (at 12.7 -15.24 180) (length 2.54) (name "CB9" (effects (font (size 1.27 1.27)))) (number "15" (effects (font (size 1.27 1.27))))) (pin power_in line (at 0 25.4 270) (length 2.54) (name "VCC" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin power_in line (at 0 -22.86 90) (length 2.54) (name "EP" (effects (font (size 1.27 1.27)))) (number "29" (effects (font (size 1.27 1.27))))) (pin power_in line (at 2.54 -22.86 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27))))))) 
+
+(symbol "R:R" (pin_numbers (hide yes)) (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) 
+
+(property "Reference" "R" (at 2.032 0 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "R" (at 0 0 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "" (at -1.778 0 90) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) 
+
+(property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) 
+
+(property "Description" "Resistor" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) 
+
+(property "ki_keywords" "R res resistor" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) 
+
+(property "ki_fp_filters" "R_*" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) 
+
+(symbol "R_0_1" 
+
+(rectangle (start -1.016 -2.54) (end 1.016 2.54) (stroke (width 0.254) (type default)) (fill (type none)))) 
+
+(symbol "R_1_1" (pin passive line (at 0 3.81 270) (length 1.27) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 -3.81 90) (length 1.27) (name "" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) (embedded_fonts no)) 
+
+(symbol "C:C" (pin_numbers (hide yes)) (pin_names (offset 0.254)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) 
+
+(property "Reference" "C" (at 0.635 2.54 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Value" "C" (at 0.635 -2.54 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "" (at 0.9652 -3.81 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) 
+
+(property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) 
+
+(property "Description" "Unpolarized capacitor" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) 
+
+(property "ki_keywords" "cap capacitor" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) 
+
+(property "ki_fp_filters" "C_*" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) 
+
+(symbol "C_0_1" 
+
+(polyline (pts 
+
+(xy -2.032 0.762) 
+
+(xy 2.032 0.762)) (stroke (width 0.508) (type default)) (fill (type none))) 
+
+(polyline (pts 
+
+(xy -2.032 -0.762) 
+
+(xy 2.032 -0.762)) (stroke (width 0.508) (type default)) (fill (type none)))) 
+
+(symbol "C_1_1" (pin passive line (at 0 3.81 270) (length 2.794) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 -3.81 90) (length 2.794) (name "" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) (embedded_fonts no)) 
+
+(symbol "lcsc:LTST-C230KSKT" (pin_numbers (hide yes)) (pin_names (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) 
+
+(property "Reference" "D" (at 0 2.54 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "LTST-C230KSKT" (at 0 -2.54 0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 0 -5.08 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 0 -7.62 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Description" "-55C~+85C 130 20mA 2V 587nm 588nm 60mcd 75mW Discrete Diode Reverse Mount Water Clear Yellow 1206 LED Indication - Discrete ROHS" (at 0 -10.16 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "LCSC" "C125108" (at 0 -12.7 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "MPN" "LTST-C230KSKT" (at 0 -15.24 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(property "Manufacturer" "Lite-On" (at 0 -17.78 0) (effects (font (size 1.27 1.27)) (hide yes))) 
+
+(symbol "LTST-C230KSKT_1_1" 
+
+(polyline (pts 
+
+(xy -1.27 2.54) 
+
+(xy -3.048 4.318)) (stroke (width 0.254) (type default)) (fill (type none))) 
+
+(polyline (pts 
+
+(xy -0.254 3.556) 
+
+(xy -2.032 5.334)) (stroke (width 0.254) (type default)) (fill (type none))) 
+
+(polyline (pts 
+
+(xy -3.048 4.318) 
+
+(xy -2.032 3.81) 
+
+(xy -2.54 3.302) 
+
+(xy -3.048 4.318)) (stroke (width 0.254) (type default)) (fill (type background))) 
+
+(polyline (pts 
+
+(xy -2.032 5.334) 
+
+(xy -1.016 4.826) 
+
+(xy -1.524 4.318) 
+
+(xy -2.032 5.334)) (stroke (width 0.254) (type default)) (fill (type background))) 
+
+(polyline (pts 
+
+(xy 1.27 -1.524) 
+
+(xy -1.27 0) 
+
+(xy 1.27 1.778) 
+
+(xy 1.27 -1.524)) (stroke (width 0.254) (type default)) (fill (type none))) 
+
+(polyline (pts 
+
+(xy -1.27 -1.778) 
+
+(xy -1.27 1.778)) (stroke (width 0.254) (type default)) (fill (type none))) (pin passive line (at 5.08 0 180) (length 3.81) (name "+" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin passive line (at -5.08 0 0) (length 3.81) (name "-" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))))) (embedded_fonts no) 
+
+(symbol (lib_id "lcsc:IS31FL3731-QFLS2-TR") (at 96.52 106.68 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "5bdcadf2-14fc-4ab3-b8d5-538a4a541332") 
+
+(property "Reference" "U12" (at 97.79 80.01 0.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Value" "IS31FL3731_0x74" (at 97.79 82.55 0.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "lcsc:QFN-28_L4.0-W4.0-P0.40-BL-EP" (at 96.52 106.68 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304231848_ISSI-Integrated-Silicon-Solution-IS31FL3731-QFLS2-TR_C191206.pdf" (at 96.52 106.68 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 96.52 106.68 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid "0299c15e-49c2-48c4-ab5d-f3cf1566ec14")) (pin "3" (uuid "c85b69dc-8517-4f19-97cb-e327975335c9")) (pin "4" (uuid "2d46cdd7-7bdf-452b-bf4b-210efb9e1d7e")) (pin "6" (uuid "dfbd75b4-1f36-4a26-9fb0-0816eeb93fb2")) (pin "7" (uuid "0489e2e6-35d6-4c13-90a5-be75d81d776f")) (pin "8" (uuid "94606cc8-f941-40d3-bc30-ebbfd7d9e81f")) (pin "9" (uuid "1d6dd603-f839-4dc7-8110-3585d22f80d9")) (pin "10" (uuid "ca90b6b7-b719-4940-a989-bc24d607b550")) (pin "11" (uuid "0b8d06ac-c11c-492b-a23a-0a3df72a476a")) (pin "12" (uuid "133b7cb8-849d-4221-ac5f-d2679e854330")) (pin "13" (uuid "59ccb2d0-1cb8-484c-9ff5-730288e7dd50")) (pin "14" (uuid "20b87532-8ca5-411b-a6ca-909d297e8980")) (pin "28" (uuid "0781cb7e-e674-4014-a9dc-b206b862f6e5")) (pin "27" (uuid "2c5f61d2-0f1c-4a38-b885-bda13e0ef880")) (pin "26" (uuid "916dc6cf-b964-49e0-8562-eec7a93a0744")) (pin "25" (uuid "c421e807-bf7b-4580-9b91-de5398f76098")) (pin "24" (uuid "9fcb3167-aa70-4e67-9ac7-751cf3846681")) (pin "23" (uuid "e50b3cec-9df8-4a48-a607-bc969585294b")) (pin "22" (uuid "1ef30d4e-cf4f-4d23-ba9a-e35f889cbccd")) (pin "21" (uuid "0d0e613d-2c11-4008-a8f1-8e5fe8437c4c")) (pin "20" (uuid "ea5c7ac5-d67f-4562-bb9f-aa3f7e245234")) (pin "19" (uuid "38d6a1a5-9800-44e9-85b3-5aa0cb2e35fa")) (pin "18" (uuid "3fa89230-3d44-4ba9-af00-be3b39c30ad4")) (pin "17" (uuid "5938ea6c-85b8-4494-940a-0d7ec186ada1")) (pin "16" (uuid "ab249fee-9224-4987-b3aa-79b86ab6596d")) (pin "15" (uuid "e233a517-6961-4428-93aa-61ce3013f4cb")) (pin "2" (uuid "feb3a4ea-ddf2-4386-a366-7c1478c3adda")) (pin "29" (uuid "83301480-55c6-4817-b601-ce4b908bc482")) (pin "5" (uuid "dbc86ba2-b7b5-449d-8748-e1b3c2362634")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "U12") (unit 1)))) 
+
+(property "MPN" "IS31FL3731-QFLS2-TR" (at 96.52 106.68 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "LCSC" "C191206" (at 96.52 106.68 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "R:R") (at 60.96 86.36 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "0d4c8368-fb86-4d12-bd9d-92ed800eb404") 
+
+(property "Reference" "R18" (at 63.246 85.09 0.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Value" "10k" (at 63.246 87.63 0.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 60.96 86.36 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "" (at 60.96 86.36 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 60.96 86.36 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid "30a4e96d-649f-4ea5-b1b9-41f3405e44a5")) (pin "2" (uuid "cae87ca2-e7da-4e1f-84f8-31e0397c9455")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "R18") (unit 1)))) 
+
+(property "MPN" "0603WAF1002T5E" (at 60.96 86.36 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "LCSC" "C25804" (at 60.96 86.36 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "R:R") (at 60.96 104.14 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "7d2dcb69-2585-4016-9e62-436b6b0a8294") 
+
+(property "Reference" "R19" (at 63.246 102.87 0.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Value" "20k" (at 63.246 105.41 0.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 60.96 104.14 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "" (at 60.96 104.14 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 60.96 104.14 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid "6be9a0d4-f005-4af3-8b6b-49aafe915f48")) (pin "2" (uuid "57d4f38e-d4f1-4480-b770-5e611ae58f19")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "R19") (unit 1)))) 
+
+(property "LCSC" "C4184" (at 60.96 104.14 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "MPN" "0603WAF2002T5E" (at 60.96 104.14 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "C:C") (at 132.08 127.0 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "33f2bb32-41ef-49f5-9d5e-6d2773a9d703") 
+
+(property "Reference" "C37" (at 135.42 125.73 0.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Value" "100nF" (at 135.42 128.27 0.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 132.08 127.0 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "" (at 132.08 127.0 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 132.08 127.0 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid "a3cee9ae-7023-4d91-b48d-557c38fa6ac6")) (pin "2" (uuid "da4336a8-eda9-4c80-99ee-6fde8446c283")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "C37") (unit 1)))) 
+
+(property "LCSC" "C14663" (at 132.08 127.0 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "MPN" "CC0603KRX7R9BB104" (at 132.08 127.0 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "C:C") (at 55.88 60.96 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "63afdf63-d309-4d28-9a83-0a6628d0ed08") 
+
+(property "Reference" "C38" (at 59.22 59.69 0.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Value" "10uF" (at 59.22 62.230000000000004 0.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 55.88 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "" (at 55.88 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 55.88 60.96 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid "e8860039-2497-45e7-920f-14fc4943ec21")) (pin "2" (uuid "c70adbac-abf2-4ca9-a938-7f4031699783")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "C38") (unit 1)))) 
+
+(property "LCSC" "C15850" (at 55.88 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "MPN" "CL21A106KAYNNNE" (at 55.88 60.96 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "C:C") (at 68.58 60.96 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "e4ff30af-8341-4a3b-a4e5-0efc56fd4eb4") 
+
+(property "Reference" "C39" (at 71.92 59.69 0.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Value" "100nF" (at 71.92 62.230000000000004 0.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 68.58 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "" (at 68.58 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 68.58 60.96 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid "e403ae9a-e564-4534-998a-64288476faf8")) (pin "2" (uuid "64b47c1e-e017-4bde-b51a-f2d3ceedfc23")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "C39") (unit 1)))) 
+
+(property "LCSC" "C14663" (at 68.58 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "MPN" "CC0603KRX7R9BB104" (at 68.58 60.96 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(wire (pts 
+
+(xy 55.88 55.88) 
+
+(xy 55.88 57.15)) (stroke (width 0) (type default)) (uuid a27b44de-2ef3-4314-b626-6bb345a4600e)) 
+
+(wire (pts 
+
+(xy 55.88 55.88) 
+
+(xy 68.58 55.88)) (stroke (width 0) (type default)) (uuid cc170b7f-2da5-4846-88fd-63d8badd06f4)) 
+
+(wire (pts 
+
+(xy 68.58 55.88) 
+
+(xy 68.58 57.15)) (stroke (width 0) (type default)) (uuid c06ab9bf-8236-49e9-a409-239b23172870)) 
+
+(wire (pts 
+
+(xy 55.88 57.15) 
+
+(xy 58.42 57.15)) (stroke (width 0) (type default)) (uuid 4019c4ab-a75f-48c9-af62-d3d9134f327f)) 
+
+(global_label "+5V_VBUS" (shape input) (at 58.42 57.15 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid 24924c48-94c0-4bef-a0c6-7f23d2ac7397) 
+
+(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 52.1691 57.15 0) (effects (font (size 1.27 1.27)) (justify right) hide))) 
+
+(global_label "+5V_VBUS" (shape input) (at 96.52 81.28 90.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid 3df3e9b3-1519-46b7-97cf-f14a9a567b74) 
+
+(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 90.2691 81.28 0) (effects (font (size 1.27 1.27)) (justify right) hide))) 
+
+(global_label "+3V3_DIG" (shape input) (at 60.96 82.55 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid add1f56c-61fb-4f3d-8eec-42ac2b797cf5) 
+
+(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 54.7091 82.55 0) (effects (font (size 1.27 1.27)) (justify right) hide))) 
+
+(wire (pts 
+
+(xy 96.52 129.54) 
+
+(xy 96.52 130.81)) (stroke (width 0) (type default)) (uuid 9500d933-3d0e-4e5c-86d7-7f01cbd5cec5)) 
+
+(wire (pts 
+
+(xy 96.52 130.81) 
+
+(xy 99.06 130.81)) (stroke (width 0) (type default)) (uuid 784e8b87-bc45-4e69-a6e1-45a106d0a836)) 
+
+(wire (pts 
+
+(xy 99.06 129.54) 
+
+(xy 99.06 130.81)) (stroke (width 0) (type default)) (uuid 0f1bb851-9fd9-4085-86a1-62d09b8742f3)) 
+
+(wire (pts 
+
+(xy 99.06 130.81) 
+
+(xy 106.68 130.81)) (stroke (width 0) (type default)) (uuid 662698a6-48ab-40a4-b585-92e898786c10)) 
+
+(global_label "DGND" (shape input) (at 106.68 130.81 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid 2d3d1042-4d99-4aee-9dc4-8be50d97c7d3) 
+
+(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 100.4291 130.81 0) (effects (font (size 1.27 1.27)) (justify right) hide))) 
+
+(junction (at 99.06 130.81) (diameter 0) (color 0 0 0 0) (uuid 290cd27d-6290-43e8-9c7a-93be4080db92)) 
+
+(wire (pts 
+
+(xy 109.22 114.3) 
+
+(xy 110.49 114.3)) (stroke (width 0) (type default)) (uuid 3e7e2e85-d53b-47fe-b3df-3f29a3b64b7f)) 
+
+(wire (pts 
+
+(xy 109.22 116.84) 
+
+(xy 110.49 116.84)) (stroke (width 0) (type default)) (uuid 129c6215-fe27-452e-a653-4b284f3a7876)) 
+
+(wire (pts 
+
+(xy 110.49 114.3) 
+
+(xy 110.49 116.84)) (stroke (width 0) (type default)) (uuid fb2c2f1b-ef88-44bd-8dac-07d9181fbe3d)) 
+
+(wire (pts 
+
+(xy 110.49 114.3) 
+
+(xy 113.03 114.3)) (stroke (width 0) (type default)) (uuid f29e5f47-a2f4-48bf-bfb6-a428afbe3bf7)) 
+
+(global_label "DGND" (shape input) (at 113.03 114.3 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid d8c28b07-680c-4654-b046-b4faf05b042d) 
+
+(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 106.7791 114.3 0) (effects (font (size 1.27 1.27)) (justify right) hide))) 
+
+(junction (at 110.49 114.3) (diameter 0) (color 0 0 0 0) (uuid 18b13fef-9c1b-436f-89bc-59ae44a2389d)) 
+
+(wire (pts 
+
+(xy 55.88 64.77) 
+
+(xy 55.88 66.04)) (stroke (width 0) (type default)) (uuid 21067ddf-dc52-4e1f-bbe4-46501ca011a1)) 
+
+(wire (pts 
+
+(xy 55.88 66.04) 
+
+(xy 68.58 66.04)) (stroke (width 0) (type default)) (uuid 5f84e434-b561-4df5-a5ab-738680c449cc)) 
+
+(wire (pts 
+
+(xy 68.58 64.77) 
+
+(xy 68.58 66.04)) (stroke (width 0) (type default)) (uuid ad594038-4413-4b04-b9dc-9ee9d5216146)) 
+
+(wire (pts 
+
+(xy 55.88 64.77) 
+
+(xy 58.42 64.77)) (stroke (width 0) (type default)) (uuid d784980d-5190-467b-a550-30ab36e35b8b)) 
+
+(global_label "DGND" (shape input) (at 58.42 64.77 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid 931aa3e5-c256-43ec-9aa4-ff2a7f5b2d1e) 
+
+(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 52.1691 64.77 0) (effects (font (size 1.27 1.27)) (justify right) hide))) 
+
+(global_label "DGND" (shape input) (at 60.96 107.95 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid d046784e-aa01-4f03-92ca-8ed183793ccd) 
+
+(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 54.7091 107.95 0) (effects (font (size 1.27 1.27)) (justify right) hide))) 
+
+(global_label "DGND" (shape input) (at 132.08 130.81 270.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid 05c9ff81-06d8-40e3-9af2-e6ff1139f047) 
+
+(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 125.8291 130.81 0) (effects (font (size 1.27 1.27)) (justify right) hide))) 
+
+(global_label "I2C_SDA" (shape input) (at 109.22 111.76 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid cf98f2a6-b701-465a-bc7d-ac1b927354d1) 
+
+(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 102.9691 111.76 0) (effects (font (size 1.27 1.27)) (justify right) hide))) 
+
+(global_label "I2C_SCL" (shape input) (at 109.22 109.22 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid 376d9e6f-52b4-49de-8c9a-6e3982ca5087) 
+
+(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 102.9691 109.22 0) (effects (font (size 1.27 1.27)) (justify right) hide))) 
+
+(label "LED_SDB" (at 83.82 91.44 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 25fad1f4-4b75-47d3-8495-cf907bc02d1a)) 
+
+(label "LED_SDB" (at 60.96 90.17 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid ab1f05e1-85c8-4225-a7b9-576b9bc64540)) 
+
+(label "LED_REXT" (at 83.82 96.52 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid b97d0afb-69cf-4d1d-865f-fb2ae98dc3e5)) 
+
+(label "LED_REXT" (at 60.96 100.33 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid f549e806-8f2a-4e75-9fef-f3499605325a)) 
+
+(label "LED_CFILT" (at 109.22 119.38 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 79bfa1b1-7003-447c-98b2-9b55a1ece9c0)) 
+
+(label "LED_CFILT" (at 132.08 123.19 90.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 1c7804e3-41bc-45f1-b7c1-d622b2f3d9af)) 
+
+(label "CA1" (at 109.22 106.68 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid fb996e48-1430-4968-8f95-f999fcbc4365)) 
+
+(label "CA2" (at 109.22 104.14 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid d3b9b13c-687a-4ccc-800e-f6f81f303149)) 
+
+(label "CA3" (at 109.22 101.6 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 0a638202-0f8d-4303-aa87-61a36d9b002d)) 
+
+(label "CA4" (at 109.22 99.06 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 21baa2f1-53ea-40ca-8a9d-a8c2a5aa91c4)) 
+
+(label "CA5" (at 109.22 96.52 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 8b5bc6e6-1e97-4497-a7e3-b08de99a7110)) 
+
+(label "CA6" (at 109.22 93.98 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid bf195bcc-4551-4a37-a3e9-a43cac9d6f75)) 
+
+(label "CA7" (at 109.22 91.44 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 77eaf805-2a97-4855-a4e4-ac5de1bdd5f1)) 
+
+(label "CA8" (at 109.22 88.9 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 91936073-4d8c-4912-a7f6-55c8ba3c9885)) 
+
+(label "CA9" (at 83.82 88.9 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 4ccd0e46-d02d-4828-9cf9-ac4b27450696)) (no_connect (at 83.82 93.98) (uuid 7e8381cf-f191-4036-9af0-a6208166865f)) (no_connect (at 83.82 99.06) (uuid 17bd0749-b1e0-410f-a521-de8b3bb63c35)) (no_connect (at 83.82 101.6) (uuid 40677229-e708-4282-8d5d-e3d9916b8ef5)) (no_connect (at 83.82 104.14) (uuid 87f13f6b-0df4-4703-a516-8349e4b6d860)) (no_connect (at 83.82 106.68) (uuid 9dcbc117-f42c-4813-9dab-083078f46879)) (no_connect (at 83.82 109.22) (uuid 466204c2-56f9-4bca-9c64-3cbcbb8eb7a1)) (no_connect (at 83.82 111.76) (uuid 567d184c-d20c-4c50-a126-f95a872dec6f)) (no_connect (at 83.82 114.3) (uuid d3301d53-cc7a-42ca-9831-cf84c77aecca)) (no_connect (at 83.82 116.84) (uuid d4f4aed2-0931-44f6-8646-fa47f95467ca)) (no_connect (at 109.22 121.92) (uuid 53a9b93c-7542-4f76-8e7a-632eb7a45a4e)) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 172.72 60.96 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "82893a88-554c-40e7-a000-abb70f7fa5d6") 
+
+(property "Reference" "D1" (at 171.83100000000002 65.778 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 171.83100000000002 68.318 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 172.72 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 172.72 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 172.72 60.96 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "e2bf9119-b789-4538-8bd7-283e7b9eb858")) (pin "1" (uuid "08f1672b-a26a-49cb-bf6a-6e047c3367cb")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D1") (unit 1)))) 
+
+(property "LCSC" "C125108" (at 172.72 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "MPN" "LTST-C230KSKT" (at 172.72 60.96 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 203.2 60.96 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "16e7b060-fc8d-4b8c-9731-4ba5600b39d0") 
+
+(property "Reference" "D2" (at 202.31099999999998 65.778 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 202.31099999999998 68.318 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 203.2 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 203.2 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 203.2 60.96 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "1783dbbc-6975-4fff-9f3b-ed8e09f31f77")) (pin "1" (uuid "a2082bc3-9d82-4c4d-8a8c-58ac54fa3926")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D2") (unit 1)))) 
+
+(property "MPN" "LTST-C230KSKT" (at 203.2 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "LCSC" "C125108" (at 203.2 60.96 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 233.68 60.96 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "315230fc-ccc1-4a72-922a-444379373034") 
+
+(property "Reference" "D3" (at 232.791 65.778 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 232.791 68.318 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 233.68 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 233.68 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 233.68 60.96 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "eb7412d2-95f8-4b3a-a67f-83fafbb2fd56")) (pin "1" (uuid "b2674378-faf3-4c12-8ada-feda1e61c893")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D3") (unit 1)))) 
+
+(property "LCSC" "C125108" (at 233.68 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "MPN" "LTST-C230KSKT" (at 233.68 60.96 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 264.16 60.96 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "e8fe9a4a-7e05-43a8-9441-1534e605be2c") 
+
+(property "Reference" "D4" (at 263.271 65.778 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 263.271 68.318 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 264.16 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 264.16 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 264.16 60.96 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "c1f03df2-22e9-464e-bf63-f38c215502e4")) (pin "1" (uuid "45ecc671-9569-4673-8f1c-e7a89fde9244")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D4") (unit 1)))) 
+
+(property "MPN" "LTST-C230KSKT" (at 264.16 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "LCSC" "C125108" (at 264.16 60.96 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 294.64 60.96 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "a08a89e5-29b7-4a70-b94c-cefe09cbb499") 
+
+(property "Reference" "D5" (at 293.751 65.778 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 293.751 68.318 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 294.64 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 294.64 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 294.64 60.96 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "73a37f7c-72c7-4534-b47c-594013633305")) (pin "1" (uuid "c82be03e-191d-4207-b462-c5daa8e0334c")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D5") (unit 1)))) 
+
+(property "LCSC" "C125108" (at 294.64 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "MPN" "LTST-C230KSKT" (at 294.64 60.96 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 325.12 60.96 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "07cfdff7-72d7-431f-8825-663310a7e7d0") 
+
+(property "Reference" "D6" (at 324.231 65.778 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 324.231 68.318 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 325.12 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 325.12 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 325.12 60.96 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "937fe935-8922-4fbc-9168-ac416b0f37de")) (pin "1" (uuid "80a12f8f-b3f3-4469-9246-4553e2273086")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D6") (unit 1)))) 
+
+(property "MPN" "LTST-C230KSKT" (at 325.12 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "LCSC" "C125108" (at 325.12 60.96 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 355.6 60.96 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "6a239cde-f777-4d0e-887b-43f25f1c1078") 
+
+(property "Reference" "D7" (at 354.711 65.778 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 354.711 68.318 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 355.6 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 355.6 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 355.6 60.96 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "9975e9fe-07cc-42f5-8458-178fe53fc0b5")) (pin "1" (uuid "22c98282-af1f-4bc1-95bb-2ae2418a5ced")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D7") (unit 1)))) 
+
+(property "MPN" "LTST-C230KSKT" (at 355.6 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "LCSC" "C125108" (at 355.6 60.96 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 386.08 60.96 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "9c07d07c-ad8c-49ef-802e-48deb8a0744e") 
+
+(property "Reference" "D8" (at 385.19100000000003 65.778 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 385.19100000000003 68.318 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 386.08 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 386.08 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 386.08 60.96 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "abfd84f0-cdaa-4cc7-b2a0-c4280fee7085")) (pin "1" (uuid "04b6b6b5-25d2-4036-b4f2-5093c4c0b3bb")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D8") (unit 1)))) 
+
+(property "LCSC" "C125108" (at 386.08 60.96 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "MPN" "LTST-C230KSKT" (at 386.08 60.96 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 172.72 86.36 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "0d2ac6e0-10d1-46b0-8ba3-e9a4e59055d9") 
+
+(property "Reference" "D9" (at 171.83100000000002 91.17800000000001 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 171.83100000000002 93.718 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 172.72 86.36 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 172.72 86.36 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 172.72 86.36 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "fa7c210f-91ce-457f-b6dc-ddb8a8121a34")) (pin "1" (uuid "30fb25b1-e5c3-4421-8ad7-35dbafbf5e85")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D9") (unit 1)))) 
+
+(property "MPN" "LTST-C230KSKT" (at 172.72 86.36 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "LCSC" "C125108" (at 172.72 86.36 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 203.2 86.36 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "bda18be5-77bf-4515-965c-f392910df524") 
+
+(property "Reference" "D10" (at 202.31099999999998 91.17800000000001 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 202.31099999999998 93.718 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 203.2 86.36 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 203.2 86.36 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 203.2 86.36 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "df71d255-cbf0-4aa6-867f-0c7330a5edf3")) (pin "1" (uuid "8e41795c-4650-4dac-bf5d-68dd986ca43b")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D10") (unit 1)))) 
+
+(property "LCSC" "C125108" (at 203.2 86.36 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "MPN" "LTST-C230KSKT" (at 203.2 86.36 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 233.68 86.36 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "4cf13a8b-dcb0-43cc-8071-a7edad2557a0") 
+
+(property "Reference" "D11" (at 232.791 91.17800000000001 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 232.791 93.718 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 233.68 86.36 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 233.68 86.36 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 233.68 86.36 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "81ca8bf5-83d9-412d-9663-cab79f93928a")) (pin "1" (uuid "421109b9-c264-4738-a131-24e8463b5f6a")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D11") (unit 1)))) 
+
+(property "LCSC" "C125108" (at 233.68 86.36 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "MPN" "LTST-C230KSKT" (at 233.68 86.36 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 264.16 86.36 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "8dc8bec0-2784-4589-b96a-ff9ddf58dff8") 
+
+(property "Reference" "D12" (at 263.271 91.17800000000001 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 263.271 93.718 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 264.16 86.36 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 264.16 86.36 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 264.16 86.36 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "bf66ee85-bc9b-4807-8694-8e9c089e12d9")) (pin "1" (uuid "babe23ec-128b-453c-a0f6-079ecdf59954")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D12") (unit 1)))) 
+
+(property "LCSC" "C125108" (at 264.16 86.36 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "MPN" "LTST-C230KSKT" (at 264.16 86.36 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 294.64 86.36 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "933a05c4-df78-4016-b383-96feab679765") 
+
+(property "Reference" "D13" (at 293.751 91.17800000000001 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 293.751 93.718 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 294.64 86.36 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 294.64 86.36 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 294.64 86.36 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "c068275a-293d-40e3-bf1c-65d6b63177f2")) (pin "1" (uuid "eb3aea94-28ff-4570-a9e8-57e40f286b94")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D13") (unit 1)))) 
+
+(property "LCSC" "C125108" (at 294.64 86.36 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "MPN" "LTST-C230KSKT" (at 294.64 86.36 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 325.12 86.36 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "f544d7c9-7470-4f30-87b7-856b6bac67aa") 
+
+(property "Reference" "D14" (at 324.231 91.17800000000001 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 324.231 93.718 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 325.12 86.36 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 325.12 86.36 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 325.12 86.36 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "dabeba1b-26fd-43e5-9434-dd35d8ad5822")) (pin "1" (uuid "ccaebf32-f15a-4248-9a5b-344a17f89a83")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D14") (unit 1)))) 
+
+(property "MPN" "LTST-C230KSKT" (at 325.12 86.36 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "LCSC" "C125108" (at 325.12 86.36 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 355.6 86.36 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "5e92bc11-640d-405f-bd92-311dad4b17c8") 
+
+(property "Reference" "D15" (at 354.711 91.17800000000001 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 354.711 93.718 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 355.6 86.36 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 355.6 86.36 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 355.6 86.36 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "79058d18-e8d5-4da3-a149-e49ecb7831ba")) (pin "1" (uuid "9854812b-1e51-4999-95a2-31a1797eafee")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D15") (unit 1)))) 
+
+(property "MPN" "LTST-C230KSKT" (at 355.6 86.36 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "LCSC" "C125108" (at 355.6 86.36 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 386.08 86.36 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "899662e6-3f4f-4707-a1f7-2ff34f79771e") 
+
+(property "Reference" "D16" (at 385.19100000000003 91.17800000000001 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 385.19100000000003 93.718 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 386.08 86.36 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 386.08 86.36 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 386.08 86.36 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "5f004268-9063-4f40-8ecd-be32cfedbbf7")) (pin "1" (uuid "32aae9ba-ad4d-46c5-8271-b5aa61fb245b")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D16") (unit 1)))) 
+
+(property "LCSC" "C125108" (at 386.08 86.36 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "MPN" "LTST-C230KSKT" (at 386.08 86.36 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(label "CA1" (at 177.8 60.96 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid f46c307d-2592-4085-8bc1-ac8fd628a79f)) 
+
+(label "CA1" (at 208.28 60.96 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid de4069e5-9cd7-456a-9a26-da4f42f6eef2)) 
+
+(label "CA1" (at 238.76 60.96 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 734c6430-cdda-4ac2-a2d7-b246be9ea277)) 
+
+(label "CA1" (at 269.24 60.96 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid be898253-9bf5-4578-9cd0-b0916f5d3829)) 
+
+(label "CA1" (at 299.72 60.96 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 1f5c480d-6149-46ab-a681-99a8ed7bd593)) 
+
+(label "CA1" (at 330.2 60.96 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid e3d75186-7ba1-44cd-82f4-5ab18a260278)) 
+
+(label "CA1" (at 360.68 60.96 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 2b324c11-98c8-4a07-89b6-c01615b74a6a)) 
+
+(label "CA1" (at 391.16 60.96 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 7b826c34-f426-4b3f-b58b-17718dc1e15b)) 
+
+(label "CA1" (at 167.64 86.36 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 1b2a589e-d82a-4235-9ad8-03149c332af7)) 
+
+(label "CA2" (at 167.64 60.96 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid d3514a08-9056-4eba-99a8-194951a2e911)) 
+
+(label "CA2" (at 177.8 86.36 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 9bbc4ccb-634b-4e90-bc2f-751324ec534a)) 
+
+(label "CA2" (at 208.28 86.36 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 9459e087-fd26-45e0-9c3c-4cfd9e4683da)) 
+
+(label "CA2" (at 238.76 86.36 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 68609d3a-39e6-4157-9b3c-e22f3efda0d0)) 
+
+(label "CA2" (at 269.24 86.36 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid b0c52967-6c09-41a2-a776-fc059d5c0ab3)) 
+
+(label "CA2" (at 299.72 86.36 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 532cb52e-6d15-4524-a739-d6d6f8f192c2)) 
+
+(label "CA2" (at 330.2 86.36 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid ff053d3c-1210-4c71-be7c-6c939b98a8d2)) 
+
+(label "CA2" (at 360.68 86.36 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid c6250c9e-2543-4635-92b2-60ca0ab1ad96)) 
+
+(label "CA2" (at 391.16 86.36 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid c6195375-954f-48d7-a831-cd3b54d8c0d5)) 
+
+(label "CA3" (at 198.12 60.96 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 1775e463-2bef-4d1a-8099-f13b8f04134e)) 
+
+(label "CA3" (at 198.12 86.36 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 983c421b-4aef-48f1-be37-cefd2e06800b)) 
+
+(label "CA4" (at 228.6 60.96 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 8dee2907-60df-4a1f-af7a-15d494217efe)) 
+
+(label "CA4" (at 228.6 86.36 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid b0ebe0d2-a3cf-44c2-b969-858464fb1590)) 
+
+(label "CA5" (at 259.08 60.96 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 86b0ac10-944d-4738-995d-e4edba995510)) 
+
+(label "CA5" (at 259.08 86.36 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 2ee99812-98fd-42a7-95c7-8f46a088f7a5)) 
+
+(label "CA6" (at 289.56 60.96 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 71ea4601-4f82-4661-9115-3948960793be)) 
+
+(label "CA6" (at 289.56 86.36 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 5375c40d-3851-4972-97ed-ce9ec34058f8)) 
+
+(label "CA7" (at 320.04 60.96 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid e349592c-275a-4453-9d35-24fc119abc52)) 
+
+(label "CA7" (at 320.04 86.36 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 94b7946c-be7a-4db6-a0ef-a89395ca9d91)) 
+
+(label "CA8" (at 350.52 60.96 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid ae0e1f9e-9c6f-4a44-a3fe-7b5a9b41e5d5)) 
+
+(label "CA8" (at 350.52 86.36 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 77fb7dde-f614-4e75-a63b-de2aebefc91b)) 
+
+(label "CA9" (at 381.0 60.96 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 80bf1d2a-2bd9-47b5-b6e6-4ba5a151b7dd)) 
+
+(label "CA9" (at 381.0 86.36 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid c1eb78fb-406c-435b-b3e0-73caa80bf287)) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 172.72 111.76 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "f89aa71e-767e-45f6-9e04-8869b6aee3c2") 
+
+(property "Reference" "D17" (at 171.83100000000002 116.578 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 171.83100000000002 119.118 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 172.72 111.76 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 172.72 111.76 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 172.72 111.76 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "d4113c23-b578-43fe-98c7-778e0301d768")) (pin "1" (uuid "273b29ec-32f7-44e3-80bb-6b5c76d5f832")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D17") (unit 1)))) 
+
+(property "MPN" "LTST-C230KSKT" (at 172.72 111.76 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "LCSC" "C125108" (at 172.72 111.76 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 203.2 111.76 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "dc97849e-eddf-46cf-bd59-9d4d7c98d51e") 
+
+(property "Reference" "D18" (at 202.31099999999998 116.578 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 202.31099999999998 119.118 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 203.2 111.76 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 203.2 111.76 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 203.2 111.76 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "b2e69709-7446-4a15-92b7-0cc16a95470f")) (pin "1" (uuid "253d9616-3956-4d19-9744-922b0c63f75b")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D18") (unit 1)))) 
+
+(property "MPN" "LTST-C230KSKT" (at 203.2 111.76 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "LCSC" "C125108" (at 203.2 111.76 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 233.68 111.76 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "9f4bc2c8-d93c-464e-8591-4f6bf909c227") 
+
+(property "Reference" "D19" (at 232.791 116.578 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 232.791 119.118 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 233.68 111.76 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 233.68 111.76 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 233.68 111.76 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "2a7e55cf-9eab-4d8e-9aa6-a45363f16c0b")) (pin "1" (uuid "cac32290-2b3e-4535-8371-f801f3c40803")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D19") (unit 1)))) 
+
+(property "MPN" "LTST-C230KSKT" (at 233.68 111.76 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "LCSC" "C125108" (at 233.68 111.76 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 264.16 111.76 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "470e3b11-0b8e-4730-91be-99310d60f12a") 
+
+(property "Reference" "D20" (at 263.271 116.578 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 263.271 119.118 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 264.16 111.76 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 264.16 111.76 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 264.16 111.76 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "3f82e94a-1537-4e55-a623-449b0f38207e")) (pin "1" (uuid "a2de619b-c93f-4371-9267-fb130fbc829f")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D20") (unit 1)))) 
+
+(property "LCSC" "C125108" (at 264.16 111.76 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "MPN" "LTST-C230KSKT" (at 264.16 111.76 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 294.64 111.76 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "b464114d-d501-49e5-af8c-3ae1bdbed0c5") 
+
+(property "Reference" "D21" (at 293.751 116.578 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 293.751 119.118 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 294.64 111.76 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 294.64 111.76 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 294.64 111.76 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "eec74e7e-2b14-4908-a168-ba2a9833574c")) (pin "1" (uuid "25f355e7-d9de-43fc-b78f-3e421dba3b49")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D21") (unit 1)))) 
+
+(property "MPN" "LTST-C230KSKT" (at 294.64 111.76 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "LCSC" "C125108" (at 294.64 111.76 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 325.12 111.76 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "7d283b09-afb3-4c08-8beb-ba43483f4183") 
+
+(property "Reference" "D22" (at 324.231 116.578 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 324.231 119.118 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 325.12 111.76 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 325.12 111.76 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 325.12 111.76 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "b5779474-cfd9-48f1-890a-b7491ab48f88")) (pin "1" (uuid "e33541ac-1f26-45ab-8b16-dd56f76186bb")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D22") (unit 1)))) 
+
+(property "MPN" "LTST-C230KSKT" (at 325.12 111.76 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "LCSC" "C125108" (at 325.12 111.76 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 355.6 111.76 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "96c175f8-5190-499b-9a72-abf63c3fd296") 
+
+(property "Reference" "D23" (at 354.711 116.578 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 354.711 119.118 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 355.6 111.76 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 355.6 111.76 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 355.6 111.76 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "4d58106a-86ac-4e8a-9a80-2e80233d19aa")) (pin "1" (uuid "28fba119-f54c-4e8c-b973-cf88de4fe1c0")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D23") (unit 1)))) 
+
+(property "MPN" "LTST-C230KSKT" (at 355.6 111.76 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "LCSC" "C125108" (at 355.6 111.76 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 386.08 111.76 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "ee9c8dd8-7665-4c3b-855f-ddd709d0347a") 
+
+(property "Reference" "D24" (at 385.19100000000003 116.578 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 385.19100000000003 119.118 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 386.08 111.76 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 386.08 111.76 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 386.08 111.76 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "a01c7fbf-ee41-4597-9ae5-aad448dd3bec")) (pin "1" (uuid "fa76a346-1e2a-4e89-a446-3733739c436a")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D24") (unit 1)))) 
+
+(property "MPN" "LTST-C230KSKT" (at 386.08 111.76 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "LCSC" "C125108" (at 386.08 111.76 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 172.72 137.16 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "ccc56d65-671d-4973-b52c-00300164ca7f") 
+
+(property "Reference" "D25" (at 171.83100000000002 141.97799999999998 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 171.83100000000002 144.518 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 172.72 137.16 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 172.72 137.16 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 172.72 137.16 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "d105e92b-1217-4e11-ad6e-57b2ebc40191")) (pin "1" (uuid "46c21cc1-6882-4378-9d86-9c7a6095b049")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D25") (unit 1)))) 
+
+(property "MPN" "LTST-C230KSKT" (at 172.72 137.16 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "LCSC" "C125108" (at 172.72 137.16 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 203.2 137.16 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "d9b5edb9-461d-45c5-837e-1c7ce3967cb6") 
+
+(property "Reference" "D26" (at 202.31099999999998 141.97799999999998 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 202.31099999999998 144.518 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 203.2 137.16 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 203.2 137.16 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 203.2 137.16 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "b0277a26-518c-43b4-9b58-4ee0a5cd1e39")) (pin "1" (uuid "7829d9c4-37ba-4215-92a3-8c04849bcdc1")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D26") (unit 1)))) 
+
+(property "MPN" "LTST-C230KSKT" (at 203.2 137.16 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "LCSC" "C125108" (at 203.2 137.16 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 233.68 137.16 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "6334cfeb-2e0e-4623-bd98-5b4778dfc936") 
+
+(property "Reference" "D27" (at 232.791 141.97799999999998 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 232.791 144.518 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 233.68 137.16 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 233.68 137.16 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 233.68 137.16 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "9e233277-e2a0-4d63-8b15-973c9fa5b411")) (pin "1" (uuid "7fe5c938-0403-449f-a559-b182e9449abc")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D27") (unit 1)))) 
+
+(property "MPN" "LTST-C230KSKT" (at 233.68 137.16 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "LCSC" "C125108" (at 233.68 137.16 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 264.16 137.16 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "2983bd8c-0079-4366-b5bd-237dc3a6720b") 
+
+(property "Reference" "D28" (at 263.271 141.97799999999998 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 263.271 144.518 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 264.16 137.16 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 264.16 137.16 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 264.16 137.16 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "028bc94e-da60-4439-9b29-15df2c14a837")) (pin "1" (uuid "c80e1d48-6f67-4f70-aebd-ec8c2b5a4741")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D28") (unit 1)))) 
+
+(property "MPN" "LTST-C230KSKT" (at 264.16 137.16 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "LCSC" "C125108" (at 264.16 137.16 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 294.64 137.16 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "4955d5dd-cbd0-4a69-a0c3-eab6fa5eb1af") 
+
+(property "Reference" "D29" (at 293.751 141.97799999999998 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 293.751 144.518 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 294.64 137.16 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 294.64 137.16 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 294.64 137.16 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "4e50c3b1-57a7-426c-8494-ba397bfe4db1")) (pin "1" (uuid "318bec20-7e7b-4035-ad12-a4d2faf58d98")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D29") (unit 1)))) 
+
+(property "MPN" "LTST-C230KSKT" (at 294.64 137.16 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "LCSC" "C125108" (at 294.64 137.16 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 325.12 137.16 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "5c4c19da-1452-4e15-a7cc-47127520aeb3") 
+
+(property "Reference" "D30" (at 324.231 141.97799999999998 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 324.231 144.518 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 325.12 137.16 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 325.12 137.16 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 325.12 137.16 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "f4ccb5ae-3018-40f6-8c99-7bbfcbf06e22")) (pin "1" (uuid "0cf28e53-f5f6-40b8-b623-a668759ffc18")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D30") (unit 1)))) 
+
+(property "LCSC" "C125108" (at 325.12 137.16 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "MPN" "LTST-C230KSKT" (at 325.12 137.16 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 355.6 137.16 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "23ac59c4-39b5-442a-9e89-8d1b48228528") 
+
+(property "Reference" "D31" (at 354.711 141.97799999999998 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 354.711 144.518 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 355.6 137.16 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 355.6 137.16 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 355.6 137.16 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "1af01ac2-2a54-489d-8f05-4e07b1b5950c")) (pin "1" (uuid "960169da-7c2d-4c0f-bbaf-1f69e68fd620")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D31") (unit 1)))) 
+
+(property "MPN" "LTST-C230KSKT" (at 355.6 137.16 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "LCSC" "C125108" (at 355.6 137.16 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(symbol (lib_id "lcsc:LTST-C230KSKT") (at 386.08 137.16 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "7d6fe404-f6d0-450b-a391-1449a462d937") 
+
+(property "Reference" "D32" (at 385.19100000000003 141.97799999999998 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "AMBER_REV" (at 385.19100000000003 144.518 0.0) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "lcsc:LED1206-RD_YELLOW-SIDE" (at 386.08 137.16 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1810231523_Lite-On-LTST-C230KSKT_C125108.pdf" (at 386.08 137.16 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 386.08 137.16 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid "e46dd5a7-5927-423a-928f-2f09717855f1")) (pin "1" (uuid "5eab0a10-64a6-47d4-b147-2a3603fb87d8")) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388" (reference "D32") (unit 1)))) 
+
+(property "MPN" "LTST-C230KSKT" (at 386.08 137.16 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "LCSC" "C125108" (at 386.08 137.16 0) (effects (font (size 1.27 1.27)) hide))) 
+
+(label "CA3" (at 177.8 111.76 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 6043fb5a-6756-41cd-8b56-6a167d89ff8b)) 
+
+(label "CA3" (at 208.28 111.76 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid a084168a-ba98-4bc9-afbc-69ddb2f67649)) 
+
+(label "CA3" (at 238.76 111.76 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 635c45cc-7c8f-4d93-970a-3d5f0059ffee)) 
+
+(label "CA3" (at 269.24 111.76 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 52f9a6ea-6fbd-44d9-ac72-1630c9988b43)) 
+
+(label "CA3" (at 299.72 111.76 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 37c872ae-597b-474d-afcb-5428341dea2e)) 
+
+(label "CA3" (at 330.2 111.76 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid d7f63e9d-5f4b-4167-8b6f-efe81a1d0e44)) 
+
+(label "CA3" (at 360.68 111.76 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid ccdc14ce-6284-4cb7-b357-4ca4c6b053c0)) 
+
+(label "CA3" (at 391.16 111.76 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 0c3b0f31-7a6f-4575-9654-080aa3022f34)) 
+
+(label "CA3" (at 228.6 137.16 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 86df0242-1679-420b-b68c-a076853320af)) 
+
+(label "CA4" (at 177.8 137.16 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid a22a9f47-3db6-4b3a-92d1-9ef778861a49)) 
+
+(label "CA4" (at 208.28 137.16 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 232ff84e-6711-469a-8524-81b87e4cefe2)) 
+
+(label "CA4" (at 238.76 137.16 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 0bb51974-3a24-4334-ba89-b416f875d89e)) 
+
+(label "CA4" (at 269.24 137.16 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 1f9d1221-f90c-42c8-b1ce-2285fa7f7970)) 
+
+(label "CA4" (at 299.72 137.16 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid d7034501-1d2e-4171-991e-07baa4a5f65a)) 
+
+(label "CA4" (at 330.2 137.16 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 25722227-f053-4e44-981a-918942353fae)) 
+
+(label "CA4" (at 360.68 137.16 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 647e82dd-c6ba-45ce-938f-b3f72c3fbed2)) 
+
+(label "CA4" (at 391.16 137.16 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid f5bc82cf-40b8-4bfb-8426-697b3c6a79e6)) 
+
+(label "CA4" (at 228.6 111.76 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 1407759e-155a-4ea4-a1e7-04bb562f302e)) 
+
+(label "CA1" (at 167.64 111.76 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 7f523637-24c2-4790-a883-46abc8888ed8)) 
+
+(label "CA1" (at 167.64 137.16 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 2fdf1552-96af-4b65-88ae-44c515dc32b8)) 
+
+(label "CA2" (at 198.12 111.76 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 1c3677bf-18d8-43c2-9b97-43032191c6cc)) 
+
+(label "CA2" (at 198.12 137.16 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid f3b67ad7-f32e-4c0b-8ab6-fd97757a0bf0)) 
+
+(label "CA5" (at 259.08 111.76 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 10afeceb-41b4-4f9e-a890-8bb039dbfa33)) 
+
+(label "CA5" (at 259.08 137.16 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid c1887e40-8ae7-471f-a5d9-94db43f5bef9)) 
+
+(label "CA6" (at 289.56 111.76 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 4dd28c13-0bb4-4518-a47f-e629fc41b4a2)) 
+
+(label "CA6" (at 289.56 137.16 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid cd13b39f-d564-4198-aae7-46d485d2015c)) 
+
+(label "CA7" (at 320.04 111.76 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 5e063dd2-e2e6-439a-a4b7-123c7861c8e5)) 
+
+(label "CA7" (at 320.04 137.16 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 62e7929a-137c-4654-92c2-57e91a43fbdb)) 
+
+(label "CA8" (at 350.52 111.76 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid c755dd4c-b17a-4d61-8033-9b21e7d695a8)) 
+
+(label "CA8" (at 350.52 137.16 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid bee2e184-97ee-4079-8897-82572a8f2f87)) 
+
+(label "CA9" (at 381.0 111.76 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 24e238b0-9c55-4646-a325-c8f24c22d245)) 
+
+(label "CA9" (at 381.0 137.16 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid d2f7d29d-4a61-4e99-a450-0f5e35c83e40)) 
+
+(text "BLOCK 7: TRANSLUCENT HORN BACKLIGHT LED ARRAY" (at 45.0 38.0 0.0) (effects (font (size 2.54 2.54))) (uuid 937b10bf-54a3-4b32-ba80-5633c48e803b)))
