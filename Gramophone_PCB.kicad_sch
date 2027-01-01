@@ -1,14 +1,43 @@
-(kicad_sch
-	(version 20260306)
-	(generator "eeschema")
-	(generator_version "10.0")
-	(uuid 4a98a731-8878-4f8c-bd1a-8151e07b88e1)
-	(paper "A4")
-	(lib_symbols)
-	(sheet_instances
-		(path "/"
-			(page "1")
-		)
-	)
-	(embedded_fonts no)
-)
+(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid 4a98a731-8878-4f8c-bd1a-8151e07b88e1) (paper "A3") (title_block (title "Gramophone PCB - FPGA Synthesizer") (date "2026-04-20") (rev "1.0")) (lib_symbols) (sheet (at 25.4 38.1) (size 63.5 25.4) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0.0)) (uuid "b9b1592f-25e4-491d-82ac-ed31133fbb4b") 
+
+(property "Sheetname" "Power" (at 25.4 37.3884 0) (effects (font (size 1.27 1.27)) (justify left bottom))) 
+
+(property "Sheetfile" "power.kicad_sch" (at 25.4 64.0884 0) (effects (font (size 1.27 1.27)) (justify left top))) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1" (page "2"))))) 
+
+(text "Block 1: USB-C (J1), USBLC6 ESD (U5), +3V3_DIG (U2),\n+3V3_ANA (U3 LP5907), +1V2_CORE (U4), FB1 DGND-AGND\njoin" (exclude_from_sim no) (at 27.94 40.64 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "4ce2b527-c34e-4cc4-ae77-bb017e5d780b")) (sheet (at 109.22 38.1) (size 63.5 25.4) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0.0)) (uuid "e8fb3987-9ec7-4f07-b4b5-1bc279779089") 
+
+(property "Sheetname" "FPGA" (at 109.22 37.3884 0) (effects (font (size 1.27 1.27)) (justify left bottom))) 
+
+(property "Sheetfile" "fpga.kicad_sch" (at 109.22 64.0884 0) (effects (font (size 1.27 1.27)) (justify left top))) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1" (page "3"))))) 
+
+(text "Block 2: iCE40UP5K-SG48 (U1), 24.576MHz osc (Y1),\nW25Q128JV flash (U6), 2x5 header (J4), RC reset" (exclude_from_sim no) (at 111.76 40.64 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "cf4b79e1-8ecf-4529-9615-19ba89e351ef")) (sheet (at 193.04 38.1) (size 63.5 25.4) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0.0)) (uuid "a93e5a86-fd72-4123-82e5-03195b4154d8") 
+
+(property "Sheetname" "Audio_DAC" (at 193.04 37.3884 0) (effects (font (size 1.27 1.27)) (justify left bottom))) 
+
+(property "Sheetfile" "audio_dac.kicad_sch" (at 193.04 64.0884 0) (effects (font (size 1.27 1.27)) (justify left top))) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1" (page "4"))))) 
+
+(text "Block 3: PCM5102APWR 24-bit I2S DAC (U7), charge-\npump caps, LPF, 3.5mm jack (J2)" (exclude_from_sim no) (at 195.58 40.64 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "e512ac85-fecb-46e6-b9c8-27fdf932b63c")) (sheet (at 25.4 83.82) (size 63.5 25.4) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0.0)) (uuid "16996391-2a6c-439b-bbd8-7998f39329f9") 
+
+(property "Sheetname" "Audio_Amp" (at 25.4 83.1084 0) (effects (font (size 1.27 1.27)) (justify left bottom))) 
+
+(property "Sheetfile" "audio_amp.kicad_sch" (at 25.4 109.8084 0) (effects (font (size 1.27 1.27)) (justify left top))) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1" (page "5"))))) 
+
+(text "Block 4: MAX98357AETE+T Class-D amp (U8), 2-pin\nspeaker pads (J5)" (exclude_from_sim no) (at 27.94 86.36 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "8ce56a69-abda-4267-b903-bf5eba7bfff4")) (sheet (at 109.22 83.82) (size 63.5 25.4) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0.0)) (uuid "b461aed0-cfc0-4418-b252-d6dbdc4bd05f") 
+
+(property "Sheetname" "Storage" (at 109.22 83.1084 0) (effects (font (size 1.27 1.27)) (justify left bottom))) 
+
+(property "Sheetfile" "storage.kicad_sch" (at 109.22 109.8084 0) (effects (font (size 1.27 1.27)) (justify left top))) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1" (page "6"))))) 
+
+(text "Block 5: Push-push microSD slot (J3), SPI pull-ups,\ncard detect" (exclude_from_sim no) (at 111.76 86.36 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "50490ad4-80e6-4b0e-9e7d-b2439abb7baf")) (sheet (at 193.04 83.82) (size 63.5 25.4) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0.0)) (uuid "d0b67ad7-fe44-49e4-8ad8-4177c7a57116") 
+
+(property "Sheetname" "Touch_Controls" (at 193.04 83.1084 0) (effects (font (size 1.27 1.27)) (justify left bottom))) 
+
+(property "Sheetfile" "touch_controls.kicad_sch" (at 193.04 109.8084 0) (effects (font (size 1.27 1.27)) (justify left top))) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1" (page "7"))))) 
+
+(text "Block 6: 2x MPR121QR2 (U9, U10) for 12 keys + 4 pads\n+ vinyl grooves, ADS1015IDGSR (U11) + 3x 10k pots\n(RV1-RV3)" (exclude_from_sim no) (at 195.58 86.36 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "b3f67d93-a744-4b44-b839-12ff1b4dfb11")) (sheet (at 25.4 129.54) (size 63.5 25.4) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0.0)) (uuid "81ddb864-e8bf-42b4-bade-06c9f6b6e388") 
+
+(property "Sheetname" "LED_Array" (at 25.4 128.8284 0) (effects (font (size 1.27 1.27)) (justify left bottom))) 
+
+(property "Sheetfile" "led_array.kicad_sch" (at 25.4 155.5284 0) (effects (font (size 1.27 1.27)) (justify left top))) (instances (project "Gramophone_PCB" (path "/4a98a731-8878-4f8c-bd1a-8151e07b88e1" (page "8"))))) 
+
+(text "Block 7: IS31FL3731-QFLS2-TR (U12) driving 32x\nreverse-mount horn LEDs (D1-D32)" (exclude_from_sim no) (at 27.94 132.08 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "5cb7debc-162b-4e1e-a48c-4d1977455fcc")) (sheet_instances (path "/" (page "1"))) (embedded_fonts no))

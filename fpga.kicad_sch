@@ -1,0 +1,1 @@
+(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "87a1d20e-6452-4e09-a8f3-42c46b3a5881") (paper "A3") (title_block (title "Block 2 - FPGA Audio Engine & Clocking")) (lib_symbols) (embedded_fonts no))
