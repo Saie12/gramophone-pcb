@@ -1,0 +1,1378 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-01T21:11:04",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/4a98a731-8878-4f8c-bd1a-8151e07b88e1",
+            "violations": [
+                {
+                    "description": "The current configuration does not include the symbol library 'R'",
+                    "items": [
+                        {
+                            "description": "Symbol R1 [R]",
+                            "pos": {
+                                "x": 38.1,
+                                "y": 93.98
+                            },
+                            "uuid": "8bd0cb18-a7ea-41e5-8b39-cc6f78e4f8c1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'R'",
+                    "items": [
+                        {
+                            "description": "Symbol R2 [R]",
+                            "pos": {
+                                "x": 38.1,
+                                "y": 109.22
+                            },
+                            "uuid": "3c31dfdb-5549-4f2a-a29d-5bd0efba853e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C10 [C]",
+                            "pos": {
+                                "x": 144.78,
+                                "y": 86.36
+                            },
+                            "uuid": "544fe56b-9857-46c3-b4ab-5b25cee6515d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C11 [C]",
+                            "pos": {
+                                "x": 154.94,
+                                "y": 86.36
+                            },
+                            "uuid": "52d4ce8d-9206-4663-9561-0e207374b0ea"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C1 [C]",
+                            "pos": {
+                                "x": 182.88,
+                                "y": 78.74
+                            },
+                            "uuid": "1ab2dfa9-5f80-4c88-9c97-fce3ba522598"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C4 [C]",
+                            "pos": {
+                                "x": 182.88,
+                                "y": 134.62
+                            },
+                            "uuid": "395ddd52-fa3e-41cd-8b54-755b363d3f24"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C7 [C]",
+                            "pos": {
+                                "x": 182.88,
+                                "y": 190.5
+                            },
+                            "uuid": "476eb673-9e4f-48ff-8ae3-b5d3efe29e92"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C2 [C]",
+                            "pos": {
+                                "x": 228.6,
+                                "y": 78.74
+                            },
+                            "uuid": "912925af-62e6-43b3-9d41-57cb72421d53"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C5 [C]",
+                            "pos": {
+                                "x": 228.6,
+                                "y": 134.62
+                            },
+                            "uuid": "d4b9693e-c30b-431e-80e1-5aadaa603693"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C8 [C]",
+                            "pos": {
+                                "x": 228.6,
+                                "y": 190.5
+                            },
+                            "uuid": "98e2fa56-8357-43ea-beb8-f747f79f5125"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C3 [C]",
+                            "pos": {
+                                "x": 238.76,
+                                "y": 78.74
+                            },
+                            "uuid": "0f95ede2-f88f-4eb1-b979-50f598bdd16a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C6 [C]",
+                            "pos": {
+                                "x": 238.76,
+                                "y": 134.62
+                            },
+                            "uuid": "4320edc0-6e28-42b0-8f08-fe7799260696"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C9 [C]",
+                            "pos": {
+                                "x": 238.76,
+                                "y": 190.5
+                            },
+                            "uuid": "e953a51d-cd88-4fe3-890a-3db83af8e2c7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'PWR_FLAG'",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG01 [PWR_FLAG]",
+                            "pos": {
+                                "x": 279.4,
+                                "y": 68.58
+                            },
+                            "uuid": "f649e4d9-eb0b-4a44-a9af-6a84058b73a2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'PWR_FLAG'",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG02 [PWR_FLAG]",
+                            "pos": {
+                                "x": 279.4,
+                                "y": 81.28
+                            },
+                            "uuid": "87a53d6d-56d0-4760-8d88-132d945d78a2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'PWR_FLAG'",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG03 [PWR_FLAG]",
+                            "pos": {
+                                "x": 279.4,
+                                "y": 93.98
+                            },
+                            "uuid": "702079a3-8f74-4381-bf38-04f304f67da1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'PWR_FLAG'",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG04 [PWR_FLAG]",
+                            "pos": {
+                                "x": 279.4,
+                                "y": 106.68
+                            },
+                            "uuid": "b574f077-1496-4a4f-91a5-83fcc5968816"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'PWR_FLAG'",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG05 [PWR_FLAG]",
+                            "pos": {
+                                "x": 279.4,
+                                "y": 152.4
+                            },
+                            "uuid": "5f63f234-8fe6-4eac-8f88-b47389aec9bb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'PWR_FLAG'",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG06 [PWR_FLAG]",
+                            "pos": {
+                                "x": 279.4,
+                                "y": 165.1
+                            },
+                            "uuid": "9ab28a4a-dfd2-49f5-b816-fbe0efe2d916"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'FerriteBead'",
+                    "items": [
+                        {
+                            "description": "Symbol FB1 [FerriteBead]",
+                            "pos": {
+                                "x": 281.94,
+                                "y": 132.08
+                            },
+                            "uuid": "6dd0f8bf-7f18-457e-aea0-cf4f3f21c295"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'R'",
+                    "items": [
+                        {
+                            "description": "Symbol R11 [R]",
+                            "pos": {
+                                "x": 93.98,
+                                "y": 93.98
+                            },
+                            "uuid": "0cd3803d-f10a-4240-acce-c556ff8862ff"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C25 [C]",
+                            "pos": {
+                                "x": 121.92,
+                                "y": 68.58
+                            },
+                            "uuid": "b954044c-49a1-4bc1-9a38-0def7361c9a7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C26 [C]",
+                            "pos": {
+                                "x": 132.08,
+                                "y": 68.58
+                            },
+                            "uuid": "3fad785d-7df5-4efe-b98d-b9b0ff1a0a25"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Conn_01x02'",
+                    "items": [
+                        {
+                            "description": "Symbol J5 [Conn_01x02]",
+                            "pos": {
+                                "x": 205.74,
+                                "y": 104.14
+                            },
+                            "uuid": "acb994aa-7e62-46e8-ac85-5b9e98aeb446"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C38 [C]",
+                            "pos": {
+                                "x": 55.88,
+                                "y": 60.96
+                            },
+                            "uuid": "63afdf63-d309-4d28-9a83-0a6628d0ed08"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'R'",
+                    "items": [
+                        {
+                            "description": "Symbol R18 [R]",
+                            "pos": {
+                                "x": 60.96,
+                                "y": 86.36
+                            },
+                            "uuid": "0d4c8368-fb86-4d12-bd9d-92ed800eb404"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'R'",
+                    "items": [
+                        {
+                            "description": "Symbol R19 [R]",
+                            "pos": {
+                                "x": 60.96,
+                                "y": 104.14
+                            },
+                            "uuid": "7d2dcb69-2585-4016-9e62-436b6b0a8294"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C39 [C]",
+                            "pos": {
+                                "x": 68.58,
+                                "y": 60.96
+                            },
+                            "uuid": "e4ff30af-8341-4a3b-a4e5-0efc56fd4eb4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C37 [C]",
+                            "pos": {
+                                "x": 132.08,
+                                "y": 127.0
+                            },
+                            "uuid": "33f2bb32-41ef-49f5-9d5e-6d2773a9d703"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C16 [C]",
+                            "pos": {
+                                "x": 55.88,
+                                "y": 116.84
+                            },
+                            "uuid": "80a13899-56b4-478a-85af-941d6e5864bc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C17 [C]",
+                            "pos": {
+                                "x": 55.88,
+                                "y": 175.26
+                            },
+                            "uuid": "d96197c2-df23-4a7e-bb5f-fdf190e11eae"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Conn_02x05_Odd_Even'",
+                    "items": [
+                        {
+                            "description": "Symbol J4 [Conn_02x05_Odd_Even]",
+                            "pos": {
+                                "x": 81.28,
+                                "y": 66.04
+                            },
+                            "uuid": "f6c538e4-2936-49e0-8de6-0407bdfafd39"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'R'",
+                    "items": [
+                        {
+                            "description": "Symbol R5 [R]",
+                            "pos": {
+                                "x": 124.46,
+                                "y": 86.36
+                            },
+                            "uuid": "be5239bc-3ffe-4919-a2ae-19f07d3be4b8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'R'",
+                    "items": [
+                        {
+                            "description": "Symbol R3 [R]",
+                            "pos": {
+                                "x": 134.62,
+                                "y": 86.36
+                            },
+                            "uuid": "953384aa-6c8c-4cad-9ada-738f39a6b0d8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'R'",
+                    "items": [
+                        {
+                            "description": "Symbol R4 [R]",
+                            "pos": {
+                                "x": 144.78,
+                                "y": 86.36
+                            },
+                            "uuid": "d45a8865-a821-413e-946d-59721a782bb4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C12 [C]",
+                            "pos": {
+                                "x": 144.78,
+                                "y": 106.68
+                            },
+                            "uuid": "83460c9b-86b5-4479-a92d-0c837b00be70"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C13 [C]",
+                            "pos": {
+                                "x": 185.42,
+                                "y": 73.66
+                            },
+                            "uuid": "495d83fe-653e-4186-b0be-57dbd8daa01f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C14 [C]",
+                            "pos": {
+                                "x": 195.58,
+                                "y": 73.66
+                            },
+                            "uuid": "e081f1fe-8051-4f71-92fc-5b235732679c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C15 [C]",
+                            "pos": {
+                                "x": 205.74,
+                                "y": 73.66
+                            },
+                            "uuid": "953754cd-3057-451a-aee3-26f98ce746fc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'R'",
+                    "items": [
+                        {
+                            "description": "Symbol R6 [R]",
+                            "pos": {
+                                "x": 274.32,
+                                "y": 93.98
+                            },
+                            "uuid": "379961f5-9e22-4e0b-9cd0-993100f15c59"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'R'",
+                    "items": [
+                        {
+                            "description": "Symbol R7 [R]",
+                            "pos": {
+                                "x": 284.48,
+                                "y": 93.98
+                            },
+                            "uuid": "38d39070-dd9b-4a14-b53e-98415da8cea6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'R'",
+                    "items": [
+                        {
+                            "description": "Symbol R8 [R]",
+                            "pos": {
+                                "x": 294.64,
+                                "y": 93.98
+                            },
+                            "uuid": "e342259e-0fa1-4f53-b3f6-addfa173a6a4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'R'",
+                    "items": [
+                        {
+                            "description": "Symbol R12 [R]",
+                            "pos": {
+                                "x": 96.52,
+                                "y": 81.28
+                            },
+                            "uuid": "d2685f40-d187-40f2-a842-0b44a962d8a6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'R'",
+                    "items": [
+                        {
+                            "description": "Symbol R13 [R]",
+                            "pos": {
+                                "x": 106.68,
+                                "y": 81.28
+                            },
+                            "uuid": "a5f21a6b-3ff8-4fa5-895a-5d6d711839a0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'R'",
+                    "items": [
+                        {
+                            "description": "Symbol R14 [R]",
+                            "pos": {
+                                "x": 116.84,
+                                "y": 81.28
+                            },
+                            "uuid": "1d660762-1e6d-4e38-84fc-38cb01a8b969"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'R'",
+                    "items": [
+                        {
+                            "description": "Symbol R15 [R]",
+                            "pos": {
+                                "x": 127.0,
+                                "y": 81.28
+                            },
+                            "uuid": "04352e12-2469-4239-850b-65990ff4daa3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C27 [C]",
+                            "pos": {
+                                "x": 175.26,
+                                "y": 99.06
+                            },
+                            "uuid": "fa40f662-7b80-4e98-9a8d-be9e6059e177"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C28 [C]",
+                            "pos": {
+                                "x": 185.42,
+                                "y": 99.06
+                            },
+                            "uuid": "f10bc50c-b93d-4f8d-8d18-c762f1c1eaa4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C18 [C]",
+                            "pos": {
+                                "x": 93.98,
+                                "y": 86.36
+                            },
+                            "uuid": "ea9dc6ff-edf9-4c33-bf59-6655fa7e1aa1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C19 [C]",
+                            "pos": {
+                                "x": 93.98,
+                                "y": 104.14
+                            },
+                            "uuid": "86728f8b-862f-443c-98af-742af71c1ebb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C21 [C]",
+                            "pos": {
+                                "x": 121.92,
+                                "y": 60.96
+                            },
+                            "uuid": "69eca605-8c6c-4c65-b753-227cb31ae5e5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C20 [C]",
+                            "pos": {
+                                "x": 132.08,
+                                "y": 60.96
+                            },
+                            "uuid": "f52deb43-ee81-4a51-b762-ef682c365d2c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C22 [C]",
+                            "pos": {
+                                "x": 162.56,
+                                "y": 86.36
+                            },
+                            "uuid": "84e7ae6f-b431-469b-8e0e-6f4a2d34bc36"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'R'",
+                    "items": [
+                        {
+                            "description": "Symbol R9 [R]",
+                            "pos": {
+                                "x": 175.26,
+                                "y": 124.46
+                            },
+                            "uuid": "6a3c8048-a50a-47df-a349-470354d5cfb3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'R'",
+                    "items": [
+                        {
+                            "description": "Symbol R10 [R]",
+                            "pos": {
+                                "x": 175.26,
+                                "y": 137.16
+                            },
+                            "uuid": "b035e4d6-9cf0-4496-a5fb-b04994572021"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C23 [C]",
+                            "pos": {
+                                "x": 195.58,
+                                "y": 129.54
+                            },
+                            "uuid": "e24755d5-9199-4219-befd-aa0452726405"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C24 [C]",
+                            "pos": {
+                                "x": 205.74,
+                                "y": 129.54
+                            },
+                            "uuid": "d4d68973-c3a4-4033-bebf-95ea7123a11d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C30 [C]",
+                            "pos": {
+                                "x": 71.12,
+                                "y": 106.68
+                            },
+                            "uuid": "3061d5a0-4b4e-4634-b536-be73a2ffeb17"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'R'",
+                    "items": [
+                        {
+                            "description": "Symbol R16 [R]",
+                            "pos": {
+                                "x": 71.12,
+                                "y": 121.92
+                            },
+                            "uuid": "4e2b99a1-347d-4136-878e-e39011969404"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C29 [C]",
+                            "pos": {
+                                "x": 96.52,
+                                "y": 76.2
+                            },
+                            "uuid": "29fcba53-638e-4c4d-8660-e25cbbd9ff2b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'KEY_C1'",
+                            "pos": {
+                                "x": 96.52,
+                                "y": 111.76
+                            },
+                            "uuid": "82ddddca-7a73-4b43-b0e7-04cc158f0a0d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'KEY_CS1'",
+                            "pos": {
+                                "x": 96.52,
+                                "y": 114.3
+                            },
+                            "uuid": "f06f5519-31df-466a-a08d-d297c31cf3a5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'KEY_D1'",
+                            "pos": {
+                                "x": 96.52,
+                                "y": 116.84
+                            },
+                            "uuid": "51a9428f-50d7-404c-953b-84bb499f35f3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'KEY_B1'",
+                            "pos": {
+                                "x": 116.84,
+                                "y": 96.52
+                            },
+                            "uuid": "f814f1e3-a0b6-47a6-88a8-e863056f9e4b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'KEY_AS1'",
+                            "pos": {
+                                "x": 116.84,
+                                "y": 99.06
+                            },
+                            "uuid": "459f9312-0e18-4b18-9347-4a20c5b7b06e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'KEY_A1'",
+                            "pos": {
+                                "x": 116.84,
+                                "y": 101.6
+                            },
+                            "uuid": "7607abcb-1f93-4d9c-a506-a46f51ad08c8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'KEY_GS1'",
+                            "pos": {
+                                "x": 116.84,
+                                "y": 104.14
+                            },
+                            "uuid": "bd9a6469-251e-4a4c-aa3c-5a767fd38e90"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'KEY_G1'",
+                            "pos": {
+                                "x": 116.84,
+                                "y": 106.68
+                            },
+                            "uuid": "3a2e3c61-f6e0-4288-9e03-1c8acc6d871c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'KEY_FS1'",
+                            "pos": {
+                                "x": 116.84,
+                                "y": 109.22
+                            },
+                            "uuid": "bae69f7a-ce7e-4b4f-8fab-8f2455be0a17"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'KEY_F1'",
+                            "pos": {
+                                "x": 116.84,
+                                "y": 111.76
+                            },
+                            "uuid": "266caaf7-86e7-41bf-a296-2c13eb8953fc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'KEY_E1'",
+                            "pos": {
+                                "x": 116.84,
+                                "y": 114.3
+                            },
+                            "uuid": "b1855e75-28a4-4bd0-9cc8-779f87bb4a3b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'KEY_DS1'",
+                            "pos": {
+                                "x": 116.84,
+                                "y": 116.84
+                            },
+                            "uuid": "4126cc97-480d-44b3-87c7-77abc9ae41fb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C32 [C]",
+                            "pos": {
+                                "x": 172.72,
+                                "y": 106.68
+                            },
+                            "uuid": "9a271cc0-a8f9-4a3b-81df-3f4270eff870"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'R'",
+                    "items": [
+                        {
+                            "description": "Symbol R17 [R]",
+                            "pos": {
+                                "x": 172.72,
+                                "y": 121.92
+                            },
+                            "uuid": "70d738c2-21b7-45f3-99e4-c7dc82bce70b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C31 [C]",
+                            "pos": {
+                                "x": 198.12,
+                                "y": 76.2
+                            },
+                            "uuid": "c132e935-4aa2-408a-ae09-5e0483fdf3e9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'PAD_PLAY'",
+                            "pos": {
+                                "x": 198.12,
+                                "y": 111.76
+                            },
+                            "uuid": "cf5173b9-552c-44c0-b4e9-fcc9befbc3aa"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'PAD_STOP'",
+                            "pos": {
+                                "x": 198.12,
+                                "y": 114.3
+                            },
+                            "uuid": "093ba245-1ab6-4b9f-a05e-b5558e797302"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'PAD_LOOP'",
+                            "pos": {
+                                "x": 198.12,
+                                "y": 116.84
+                            },
+                            "uuid": "054f10d5-7ec7-4b98-8d2a-dd905a32cb99"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'VINYL_G3'",
+                            "pos": {
+                                "x": 218.44,
+                                "y": 106.68
+                            },
+                            "uuid": "d861dd6d-242c-4bc7-b2b9-55692293cc23"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'VINYL_G2'",
+                            "pos": {
+                                "x": 218.44,
+                                "y": 109.22
+                            },
+                            "uuid": "57909c0a-c550-47a4-9fc5-d6ced04dcf21"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'VINYL_G1'",
+                            "pos": {
+                                "x": 218.44,
+                                "y": 111.76
+                            },
+                            "uuid": "cfdc001d-0963-4bb6-a07d-e50ebfebcc5b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'VINYL_G0'",
+                            "pos": {
+                                "x": 218.44,
+                                "y": 114.3
+                            },
+                            "uuid": "71316adf-0d03-4058-94d1-af80499e708e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'PAD_MODE'",
+                            "pos": {
+                                "x": 218.44,
+                                "y": 116.84
+                            },
+                            "uuid": "ddf01c9f-d3cd-4b66-a937-da37a2e09bcb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C34 [C]",
+                            "pos": {
+                                "x": 274.32,
+                                "y": 165.1
+                            },
+                            "uuid": "7e7423ea-1c01-4a22-aa42-d6fc3823a951"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C33 [C]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 78.74
+                            },
+                            "uuid": "dc54fa59-4b32-41b8-9ed1-a612b90e555f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C35 [C]",
+                            "pos": {
+                                "x": 312.42,
+                                "y": 165.1
+                            },
+                            "uuid": "9a2a4d7a-1cca-4f7c-bac6-e9dc3fb4dfc9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'C'",
+                    "items": [
+                        {
+                            "description": "Symbol C36 [C]",
+                            "pos": {
+                                "x": 350.52,
+                                "y": 165.1
+                            },
+                            "uuid": "2c48465d-675c-41bb-82ec-25bed34b6bd1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                }
+            ]
+        },
+        {
+            "path": "/Power/",
+            "uuid_path": "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/b9b1592f-25e4-491d-82ac-ed31133fbb4b",
+            "violations": []
+        },
+        {
+            "path": "/FPGA/",
+            "uuid_path": "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/e8fb3987-9ec7-4f07-b4b5-1bc279779089",
+            "violations": []
+        },
+        {
+            "path": "/Audio_DAC/",
+            "uuid_path": "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/a93e5a86-fd72-4123-82e5-03195b4154d8",
+            "violations": []
+        },
+        {
+            "path": "/Audio_Amp/",
+            "uuid_path": "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/16996391-2a6c-439b-bbd8-7998f39329f9",
+            "violations": []
+        },
+        {
+            "path": "/Storage/",
+            "uuid_path": "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/b461aed0-cfc0-4418-b252-d6dbdc4bd05f",
+            "violations": []
+        },
+        {
+            "path": "/Touch_Controls/",
+            "uuid_path": "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/d0b67ad7-fe44-49e4-8ad8-4177c7a57116",
+            "violations": []
+        },
+        {
+            "path": "/LED_Array/",
+            "uuid_path": "/4a98a731-8878-4f8c-bd1a-8151e07b88e1/81ddb864-e8bf-42b4-bade-06c9f6b6e388",
+            "violations": []
+        }
+    ],
+    "source": "Gramophone_PCB.kicad_sch"
+}
