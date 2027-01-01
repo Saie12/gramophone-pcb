@@ -3,7 +3,7 @@
   <rect x="6.00" y="169.80" width="168.00" height="65.80" rx="1.4" fill="none" stroke="#ffffff" stroke-width="0.25" />
   <line x1="7.00" y1="178.20" x2="173.00" y2="178.20" stroke="#ffffff" stroke-width="0.28" />
   <line x1="7.00" y1="179.40" x2="173.00" y2="179.40" stroke="#ffffff" stroke-width="0.16" />
-  <text x="90.00" y="138.00" font-family="serif" font-size="2.6" text-anchor="middle" fill="#ffffff">GRAMOPHONE PCB // 33/45</text>
+  <text x="90.00" y="144.80" font-family="serif" font-size="1.75" text-anchor="middle" fill="#ffffff">GRAMOPHONE PCB // 33/45</text>
   <text x="90.00" y="174.50" font-family="serif" font-size="3.2" text-anchor="middle" fill="#ffffff">GRAMOPHONE PCB // REV A</text>
   <text x="115.00" y="207.20" font-family="serif" font-size="2.3" text-anchor="middle" fill="#ffffff">VOLUME</text>
   <text x="135.00" y="207.20" font-family="serif" font-size="2.3" text-anchor="middle" fill="#ffffff">PITCH</text>
