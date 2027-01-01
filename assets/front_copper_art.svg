@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="240mm" viewBox="0 0 180 240">
+  <title>Gramophone PCB - Front Copper Art</title>
+  
+  <circle cx="90.00" cy="145.00" r="18" fill="none" stroke="#c89d3c" stroke-width="0.25" />
+  <circle cx="90.00" cy="145.00" r="21" fill="none" stroke="#c89d3c" stroke-width="0.25" />
+  <circle cx="90.00" cy="145.00" r="24" fill="none" stroke="#c89d3c" stroke-width="0.25" />
+  <circle cx="90.00" cy="145.00" r="27" fill="none" stroke="#c89d3c" stroke-width="0.25" />
+  <circle cx="90.00" cy="145.00" r="30" fill="none" stroke="#c89d3c" stroke-width="0.25" />
+  <circle cx="90.00" cy="145.00" r="33" fill="none" stroke="#c89d3c" stroke-width="0.25" />
+  <circle cx="90.00" cy="145.00" r="36" fill="none" stroke="#c89d3c" stroke-width="0.25" />
+  <circle cx="90.00" cy="145.00" r="39" fill="none" stroke="#c89d3c" stroke-width="0.25" />
+  <circle cx="90.00" cy="145.00" r="42" fill="none" stroke="#c89d3c" stroke-width="0.25" />
+  <circle cx="90.00" cy="145.00" r="45" fill="none" stroke="#c89d3c" stroke-width="0.25" />
+  <circle cx="90.00" cy="145.00" r="48" fill="none" stroke="#c89d3c" stroke-width="0.25" />
+  <circle cx="90.00" cy="145.00" r="51" fill="none" stroke="#c89d3c" stroke-width="0.25" />
+  <circle cx="90.00" cy="145.00" r="54" fill="none" stroke="#c89d3c" stroke-width="0.35" />
+  
+  <circle cx="34.00" cy="214.00" r="12" fill="none" stroke="#c89d3c" stroke-width="0.8" />
+  
+  <path d="M 10.00,234.00 Q 50.00,232.00 90.00,234.00 T 170.00,234.00" fill="none" stroke="#c89d3c" stroke-width="0.2" />
+  <path d="M 10.00,224.00 Q 50.00,222.00 90.00,224.00 T 170.00,224.00" fill="none" stroke="#c89d3c" stroke-width="0.2" />
+  <path d="M 10.00,214.00 Q 50.00,212.00 90.00,214.00 T 170.00,214.00" fill="none" stroke="#c89d3c" stroke-width="0.2" />
+  <path d="M 10.00,204.00 Q 50.00,202.00 90.00,204.00 T 170.00,204.00" fill="none" stroke="#c89d3c" stroke-width="0.2" />
+  <path d="M 10.00,194.00 Q 50.00,192.00 90.00,194.00 T 170.00,194.00" fill="none" stroke="#c89d3c" stroke-width="0.2" />
+  <path d="M 10.00,184.00 Q 50.00,182.00 90.00,184.00 T 170.00,184.00" fill="none" stroke="#c89d3c" stroke-width="0.2" />
+  <path d="M 10.00,174.00 Q 50.00,172.00 90.00,174.00 T 170.00,174.00" fill="none" stroke="#c89d3c" stroke-width="0.2" />
+</svg>

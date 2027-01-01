@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="240mm" viewBox="0 0 180 240">
+  <title>Gramophone PCB - Horn Windows</title>
+  <path d="M 67.86,48.55 L 57.51,9.91 A 56 56 0 0 0 41.22,17.07 L 61.18,51.23 A 16 16 0 0 1 67.86,48.55 Z" fill="#d9a441" fill-opacity="0.7" stroke="#000000" stroke-width="0.15" />
+  <path d="M 61.99,50.81 L 44.00,15.50 A 56 56 0 0 0 28.91,27.06 L 56.11,54.82 A 16 16 0 0 1 61.99,50.81 Z" fill="#d9a441" fill-opacity="0.7" stroke="#000000" stroke-width="0.15" />
+  <path d="M 56.71,54.17 L 31.11,24.64 A 56 56 0 0 0 20.11,40.47 L 52.87,60.39 A 16 16 0 0 1 56.71,54.17 Z" fill="#d9a441" fill-opacity="0.7" stroke="#000000" stroke-width="0.15" />
+  <path d="M 53.20,59.46 L 21.25,37.24 A 56 56 0 0 0 17.00,56.51 L 51.98,66.15 A 16 16 0 0 1 53.20,59.46 Z" fill="#d9a441" fill-opacity="0.7" stroke="#000000" stroke-width="0.15" />
+  <path d="M 52.00,65.24 L 17.00,53.00 A 56 56 0 0 0 20.47,73.17 L 52.97,71.91 A 16 16 0 0 1 52.00,65.24 Z" fill="#d9a441" fill-opacity="0.7" stroke="#000000" stroke-width="0.15" />
+  <path d="M 52.66,70.96 L 19.37,69.85 A 56 56 0 0 0 30.14,87.46 L 56.00,77.15 A 16 16 0 0 1 52.66,70.96 Z" fill="#d9a441" fill-opacity="0.7" stroke="#000000" stroke-width="0.15" />
+  <path d="M 55.34,76.33 L 28.18,85.62 A 56 56 0 0 0 43.33,98.33 L 61.36,80.95 A 16 16 0 0 1 55.34,76.33 Z" fill="#d9a441" fill-opacity="0.7" stroke="#000000" stroke-width="0.15" />
+  <path d="M 60.41,80.42 L 40.96,97.45 A 56 56 0 0 0 58.65,103.85 L 67.61,83.24 A 16 16 0 0 1 60.41,80.42 Z" fill="#d9a441" fill-opacity="0.7" stroke="#000000" stroke-width="0.15" />
+</svg>
