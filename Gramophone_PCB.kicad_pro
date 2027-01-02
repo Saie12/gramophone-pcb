@@ -290,63 +290,6 @@
         "via_diameter": 0.5,
         "via_drill": 0.3,
         "wire_width": 6
-      },
-      {
-        "clearance": 0.15,
-        "name": "Clock",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": -1,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.15,
-        "tuning_profile": "",
-        "via_diameter": 0.5,
-        "via_drill": 0.25
-      },
-      {
-        "clearance": 0.15,
-        "name": "I2S_Audio",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": -1,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.15,
-        "tuning_profile": "",
-        "via_diameter": 0.5,
-        "via_drill": 0.25
-      },
-      {
-        "clearance": 0.2,
-        "name": "Power",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": -1,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.6,
-        "tuning_profile": "",
-        "via_diameter": 0.6,
-        "via_drill": 0.3
-      },
-      {
-        "clearance": 0.2,
-        "diff_pair_gap": 0.2,
-        "diff_pair_width": 0.35,
-        "name": "Speaker_Diff",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": -1,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.35,
-        "tuning_profile": "",
-        "via_diameter": 0.55,
-        "via_drill": 0.3
-      },
-      {
-        "clearance": 0.3,
-        "name": "Touch",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": -1,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.15,
-        "tuning_profile": "",
-        "via_diameter": 0.5,
-        "via_drill": 0.25
       }
     ],
     "meta": {
@@ -354,44 +297,7 @@
     },
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": [
-      {
-        "netclass": "Power",
-        "pattern": "+5V_VBUS"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "+3V3_*"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "+1V2_CORE"
-      },
-      {
-        "netclass": "I2S_Audio",
-        "pattern": "I2S_*"
-      },
-      {
-        "netclass": "Clock",
-        "pattern": "/FPGA/CLK_24M576"
-      },
-      {
-        "netclass": "Speaker_Diff",
-        "pattern": "SPK_*"
-      },
-      {
-        "netclass": "Touch",
-        "pattern": "/Touch_Controls/KEY_*"
-      },
-      {
-        "netclass": "Touch",
-        "pattern": "/Touch_Controls/PAD_*"
-      },
-      {
-        "netclass": "Touch",
-        "pattern": "/Touch_Controls/VINYL_*"
-      }
-    ]
+    "netclass_patterns": []
   },
   "pcbnew": {
     "last_paths": {
@@ -416,7 +322,12 @@
       }
     ]
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "4a98a731-8878-4f8c-bd1a-8151e07b88e1",
+      "Root"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {
